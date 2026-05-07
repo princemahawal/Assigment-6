@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact Management</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<h1>Contact Management System</h1>
+
+<a href="/">Home</a> |
+<a href="/add">Add Contact</a>
+
+<hr>
+
+{% block content %}{% endblock %}
+
+</body>
+</html>

@@ -1,0 +1,18 @@
+body {
+    font-family: Arial;
+    margin: 20px;
+}
+
+h1 {
+    color: darkblue;
+}
+
+table {
+    width: 80%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 10px;
+    text-align: center;
+}
